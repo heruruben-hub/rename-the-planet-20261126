@@ -3,6 +3,10 @@
 
 One line, under 200 characters: a funny new name for Mars and the why,
 in the same breath.
+
+The joke: Mars is red like the dating app's flame, dusty and deserted like
+a dead profile, and after four billion years it still hasn't matched with
+anyone — so the new name earns itself.
 """
 
 import os
